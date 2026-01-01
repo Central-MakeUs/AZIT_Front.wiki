@@ -7,11 +7,8 @@
 - [기능 설명](https://github.com/Central-MakeUs/AZIT_Front/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
 
 ### 🛠 운영 & 품질
-- [트러블슈팅]()
-- [테스트 전략]()
-- [배포 가이드]()
+- [트러블슈팅](https://github.com/Central-MakeUs/AZIT_Front/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
 
 ### 👥 팀 & 기타
-- [팀 소개]()
-- [프로젝트 일정]()
-- [레퍼런스 & 링크]()
+- [팀 소개](https://github.com/Central-MakeUs/AZIT_Front/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
+- [레퍼런스 & 링크](https://github.com/Central-MakeUs/AZIT_Front/wiki/%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4-&-%EB%A7%81%ED%81%AC)
